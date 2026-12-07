@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#000000" />
+    <title>滚动播放</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="track">
+      <div id="scrolly-video" role="img" aria-label="用滚动控制播放的视频"></div>
+    </div>
+    <div class="hud">
+      <div class="progress" aria-hidden="true">
+        <span id="progress"></span>
+      </div>
+      <p id="status">正在逐帧解码</p>
+      <p id="hint">向下滚动前进，向上滚动倒放</p>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
